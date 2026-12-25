@@ -1,0 +1,24 @@
+[1mdiff --git a/Loops/Practice Set/07_Practice_Set.py b/Loops/Practice Set/07_Practice_Set.py[m
+[1mindex ad22748..b3bbcd7 100644[m
+[1m--- a/Loops/Practice Set/07_Practice_Set.py[m	
+[1m+++ b/Loops/Practice Set/07_Practice_Set.py[m	
+[36m@@ -1,7 +1,12 @@[m
+[31m-n = int(input("Enter the number: "))[m
+[32m+[m[32m'''[m
+[32m+[m[32m  *[m
+[32m+[m[32m ***[m
+[32m+[m[32m*****[m
+[32m+[m[32m'''[m
+[32m+[m
+[32m+[m[32mn = int(input("ENter any number: "))[m
+ [m
+[31m-product = 1[m
+ for i in range(1, n+1):[m
+[31m-    product = product * i[m
+[31m-    [m
+[31m-print(f"The factorial of {n} is {product}")[m
+\ No newline at end of file[m
+[32m+[m[32m    print(" "* (n-i), end="")[m
+[32m+[m[32m    print("*"* (2*i-1), end="")[m
+[32m+[m[32m    print("\n")[m
+\ No newline at end of file[m
